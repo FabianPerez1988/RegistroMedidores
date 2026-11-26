@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meter Records</string>
+
+    <!-- List screen -->
+    <string name="titulo_listado">Meter records</string>
+    <string name="nueva_medicion">New reading</string>
+    <string name="sin_mediciones">No readings recorded</string>
+
+    <!-- Form screen -->
+    <string name="titulo_formulario">Register reading</string>
+    <string name="tipo_servicio">Utility type</string>
+    <string name="valor_medidor">Meter reading</string>
+    <string name="fecha">Date</string>
+    <string name="guardar">Save</string>
+    <string name="cancelar">Cancel</string>
+
+    <!-- Utility types -->
+    <string name="agua">Water</string>
+    <string name="luz">Electricity</string>
+    <string name="gas">Gas</string>
+
+    <!-- Validation messages -->
+    <string name="campos_obligatorios">Complete all fields</string>
+    <string name="valor_invalido">Enter a valid reading</string>
+    <string name="fecha_invalida">Enter a valid date</string>
+
+    <!-- Delete readings -->
+    <string name="eliminar">Delete</string>
+    <string name="confirmar_eliminacion">Confirm deletion</string>
+    <string name="mensaje_eliminar">Do you want to delete this reading?</string>
+</resources>

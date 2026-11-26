@@ -1,0 +1,32 @@
+
+<resources>
+    <string name="app_name">Registro de Medidores</string>
+
+    <!-- Pantalla de listado -->
+    <string name="titulo_listado">Registro de medidores</string>
+    <string name="nueva_medicion">Nueva medición</string>
+    <string name="sin_mediciones">No hay mediciones registradas</string>
+
+    <!-- Pantalla de formulario -->
+    <string name="titulo_formulario">Registrar medición</string>
+    <string name="tipo_servicio">Tipo de servicio</string>
+    <string name="valor_medidor">Valor del medidor</string>
+    <string name="fecha">Fecha</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+
+    <!-- Tipos de servicio -->
+    <string name="agua">Agua</string>
+    <string name="luz">Luz</string>
+    <string name="gas">Gas</string>
+
+    <!-- Mensajes de validación -->
+    <string name="campos_obligatorios">Complete todos los campos</string>
+    <string name="valor_invalido">Ingrese un valor válido</string>
+    <string name="fecha_invalida">Ingrese una fecha válida</string>
+
+    <!-- Eliminación de mediciones -->
+    <string name="eliminar">Eliminar</string>
+    <string name="confirmar_eliminacion">Confirmar eliminación</string>
+    <string name="mensaje_eliminar">¿Desea eliminar esta medición?</string>
+</resources>
